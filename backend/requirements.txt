@@ -1,0 +1,19 @@
+fastapi==0.101.0
+uvicorn[standard]==0.22.0
+pydantic==2.5.1
+python-multipart==0.0.6
+aiofiles==23.1.0
+sqlalchemy==2.1.0
+databases==0.6.0
+psycopg2-binary==2.9.7
+celery==5.3.1
+redis==4.6.0
+minio==7.1.0
+librosa==0.10.0.post2
+numpy==1.26.0
+pretty_midi==0.3.21
+soundfile==0.12.1
+requests==2.31.0
+python-dotenv==1.0.0
+# crepe: use a compatible installation for your environment; this is a placeholder
+crepe==0.0.1
